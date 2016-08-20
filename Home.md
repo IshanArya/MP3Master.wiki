@@ -7,7 +7,7 @@ Just run jar file, put in some search you want to do, click "enter" or the butto
 
 **NOTE: Don't add any punctuation in your search. I haven't factored that in, yet, so it messes up the search. Also put in artist name for better results (e.g. "she will be loved maroon 5").**
 
-## Java 8 Need to Work
+## Java 8 Needed to Work
 [Get Java](https://java.com/en/download/)
 
 ## Version 1.0
