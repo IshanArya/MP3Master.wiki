@@ -11,6 +11,8 @@ Just run jar file, put in some search you want to do, click "enter" or the butto
 [Get Java](https://java.com/en/download/)
 
 ## Versions
+**Jar File 1.2 -** [Download](https://github.com/IshanArya/MP3Master/raw/master/versions/MP3%20Master%201.2.jar)
+
 **Jar File 1.1 -** [Download](https://github.com/IshanArya/MP3Master/raw/master/versions/MP3%20Master%201.1.jar)
 
 **Jar File 1.0 -** [Download](https://github.com/IshanArya/MP3Master/raw/master/versions/MP3%20Master%201.0.jar)
