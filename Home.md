@@ -10,5 +10,7 @@ Just run jar file, put in some search you want to do, click "enter" or the butto
 ## Java 8 Needed to Work
 [Get Java](https://java.com/en/download/)
 
-## Version 1.0
-**Jar File -** [Download](https://github.com/IshanArya/MP3Master/raw/master/versions/MP3%20Master%201.0.jar)
+## Versions
+**Jar File 1.1 -** [Download](https://github.com/IshanArya/MP3Master/raw/master/versions/MP3%20Master%201.1.jar)
+
+**Jar File 1.0 -** [Download](https://github.com/IshanArya/MP3Master/raw/master/versions/MP3%20Master%201.0.jar)
